@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "multi_agent_system": {
+      "path": "src.simple_agent_graph:create_multi_agent_graph",
+      "description": "多Agent协作系统 - 演示每个Agent有自己的小上下文，全局上下文同步整体进度"
+    }
+  },
+  "env": ".env"
+}
